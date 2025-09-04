@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <title>Zona Fitness - Ener-Gym</title>
+  <link rel="stylesheet" href="zona-fitness.css"/>
+</head>
+<body>
+  <header class="header">
+  <nav class="navbar">
+    <div class="logo">
+      <img src="imagenes/Fondo-Ener-Gym-removebg-preview.png" alt="Logo de Ener-Gym" />
+    </div>
+
+   
+
+   <!-- Buscador centrado -->
+<div class="buscador">
+  <input id="buscador" type="text" placeholder="Buscar usuarios" autocomplete="off" />
+  <button id="btnBuscar"><i class="fa fa-search"></i></button>
+</div>
+
+
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="zona-fitness.html">Zona Fitness</a></li>
+    </ul>
+  </nav>
+</header>
+
+ 
+
+ <section class="usuarios-fitness">
+  <h2 class="titulo-usuarios">Usuarios</h2>
+
+  <!-- Paginación (DEBE ESTAR VACÍA) -->
+  <div class="paginacion"></div>
+
+  <!-- Lista de usuarios -->
+  <div class="lista-usuarios">
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Juan Trujillo</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Daniela Gomez</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Camilo Triana</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Andres Bernal</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Melanie Sanchez</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Fabian Torres</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Andrea Cruz</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+    
+    <div class="usuario-card">
+      <i class="fas fa-user"></i>
+      <h4>Camilo Sandoval</h4>
+      <button>Editar</button>
+      <button>Eliminar</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+<h2 class="titulo-rutinas">Gestión de rutinas</h2>
+
+<!-- Buscador -->
+<div class="buscador">
+  <input type="text" placeholder="Buscar rutinas">
+  <button><i class="fa fa-search"></i></button>
+</div>
+
+<!-- Lista de rutinas -->
+<div class="lista-rutinas">
+  <div class="card">
+    <img src="imagenes/rutina-pecho.png" alt="Pecho">
+    <p><strong>Lunes - Pecho</strong></p>
+    <p>Duración: 45 minutos</p>
+    <p>Tipo: Fuerza</p>
+    <div class="acciones">
+      <button class="btn-editar">Editar</button>
+      <button class="btn-icono"><i class="fa fa-arrows-rotate"></i></button>
+      <button class="btn-eliminar">Eliminar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="imagenes/rutina-pierna.png" alt="Pierna">
+    <p><strong>Martes - Pierna</strong></p>
+    <p>Duración: 35 minutos</p>
+    <p>Tipo: Resistencia</p>
+    <div class="acciones">
+      <button class="btn-editar">Editar</button>
+      <button class="btn-icono"><i class="fa fa-arrows-rotate"></i></button>
+      <button class="btn-eliminar">Eliminar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="imagenes/rutina-espalda.png" alt="Espalda">
+    <p><strong>Miércoles - Espalda</strong></p>
+    <p>Duración: 25 minutos</p>
+    <p>Tipo: Fuerza</p>
+    <div class="acciones">
+      <button class="btn-editar">Editar</button>
+      <button class="btn-icono"><i class="fa fa-arrows-rotate"></i></button>
+      <button class="btn-eliminar">Eliminar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="imagenes/rutina-gluteos.png" alt="Glúteos">
+    <p><strong>Jueves - Glúteos</strong></p>
+    <p>Duración: 30 minutos</p>
+    <p>Tipo: Fuerza</p>
+    <div class="acciones">
+      <button class="btn-editar">Editar</button>
+      <button class="btn-icono"><i class="fa fa-arrows-rotate"></i></button>
+      <button class="btn-eliminar">Eliminar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="imagenes/rutina-abdomen.png" alt="Abdominal">
+    <p><strong>Viernes - Abdominal</strong></p>
+    <p>Duración: 35 minutos</p>
+    <p>Tipo: Fuerza</p>
+    <div class="acciones">
+      <button class="btn-editar">Editar</button>
+      <button class="btn-icono"><i class="fa fa-arrows-rotate"></i></button>
+      <button class="btn-eliminar">Eliminar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="imagenes/triceps.png" alt="Tríceps">
+    <p><strong>Sábado - Tríceps</strong></p>
+    <p>Duración: 45 minutos</p>
+    <p>Tipo: Fuerza</p>
+    <div class="acciones">
+      <button class="btn-editar">Editar</button>
+      <button class="btn-icono"><i class="fa fa-arrows-rotate"></i></button>
+      <button class="btn-eliminar">Eliminar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Sección de Suplementos -->
+ <section id="suplementos"></section>
+<h2 class="titulo-suplementos">Suplementos</h2>
+
+<div class="suplementos-wrapper">
+  <!-- Cards -->
+  <div class="suplementos-grid2">
+    <div class="suplemento-card2">
+      <img src="imagenes/whey.png" alt="Proteina Whey">
+      <p><strong>Nombre:</strong> Proteina Whey</p>
+      <p>Cantidad: 2</p>
+      <p>Precio: $120.000</p>
+      
+    </div>
+
+    <div class="suplemento-card2">
+      <img src="imagenes/creatine.png" alt="Creatine">
+      <p><strong>Nombre:</strong> Creatine</p>
+      <p>Cantidad: 1</p>
+      <p>Precio: $180.000</p>
+    </div>
+
+    <div class="suplemento-card2">
+      <img src="imagenes/Mega-plex.png" alt="Proteina Whey">
+      <p><strong>Nombre:</strong> Proteina Whey</p>
+      <p>Cantidad: 3</p>
+      <p>Precio: $70.000</p>
+    </div>
+
+    <div class="suplemento-card2">
+      <img src="imagenes/aminoacidos.png" alt="Aminoacidos">
+      <p><strong>Nombre:</strong> Aminoacidos</p>
+      <p>Cantidad: 1</p>
+      <p>Precio: $210.000</p>
+    </div>
+
+    <div class="suplemento-card2">
+      <img src="imagenes/pre-entreno.png" alt="Pre-entreno">
+      <p><strong>Nombre:</strong> Pre-entreno</p>
+      <p>Cantidad: 6</p>
+      <p>Precio: $145.000</p>
+    </div>
+
+    <div class="suplemento-card2">
+      <img src="imagenes/glutamine.png" alt="Glutamine">
+      <p><strong>Nombre:</strong> Glutamine</p>
+      <p>Cantidad: 2</p>
+      <p>Precio: $74.900</p>
+    </div>
+  </div>
+
+
+<div id="modalCarrito" class="modal">
+  <div class="sidebar-content">
+    <span class="close">&times;</span>
+
+    <!-- Contenedor de opciones y carrito -->
+    <div class="menu-carrito">
+      <div class="menu-opciones">
+        <button id="btnVerInventario">🔍 Ver inventario de suplementos</button>
+        <button id="btnEditarSuplementos">✏️ Editar suplementos</button>
+        <button id="btnAgregarSuplementos">➕ Agregar suplementos</button>
+      </div>
+
+      <!-- Carrito dentro del mismo cuadro -->
+      <div id="iconoCarrito">
+  <i class="fas fa-shopping-cart"></i>
+  <span id="contadorCarrito">0</span>
+</div>
+
+
+    <!-- Aquí se cargará dinámicamente el contenido -->
+    <div id="contenidoCarrito"></div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<script src="js/carrito.js"></script>
+  <script src="js/paginacion.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/editar.js"></script>
+<script src="js/gestion-rutina.js"></script>
+
+
+
+<!-- Modal -->
+
+</body>
+</html>
